@@ -29,7 +29,6 @@ The following demonstration projects are being prepared for publication:
 | Business Operations Playbook | Establish ownership, operating cadence and accountability |
 | Executive KPI Dashboard | Monitor delivery, capacity, profitability and cash collection |
 | SOP & Process Library | Standardize repeatable workflows and handoffs |
-| Workflow Automation Lab | Demonstrate practical business automation |
 | Operations Case Studies | Explain operational challenges, interventions and outcomes |
 
 Demonstration projects use fictional or sanitized data. Client-specific information is kept private.
