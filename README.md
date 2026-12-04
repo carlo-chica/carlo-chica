@@ -19,17 +19,17 @@ With 15+ years of operations leadership experience, I help founders turn strateg
 
 ClickUp · Notion · ChatGPT · Google Workspace · Asana · Zapier · AI Agents · MCP Integrations
 
-## Portfolio roadmap
+## Operations portfolio
 
-The following demonstration projects are being prepared for publication:
+Explore my operating frameworks, AI governance designs, interactive dashboard prototype and anonymized career case studies:
 
 | Project | Business application |
 | --- | --- |
-| AI Operating System | Govern AI-assisted execution with clear approval and quality controls |
-| Business Operations Playbook | Establish ownership, operating cadence and accountability |
-| Executive KPI Dashboard | Monitor delivery, capacity, profitability and cash collection |
-| SOP & Process Library | Standardize repeatable workflows and handoffs |
-| Operations Case Studies | Explain operational challenges, interventions and outcomes |
+| [AI Operating System](https://github.com/carlo-chica/ai-operations-os) | Govern AI-assisted execution with clear approval and quality controls |
+| [Business Operations Playbook](https://github.com/carlo-chica/business-operations-playbook) | Establish ownership, operating cadence and accountability |
+| [Executive KPI Dashboard](https://github.com/carlo-chica/executive-kpi-dashboard) | Monitor delivery, capacity, profitability and cash collection |
+| [SOP & Process Library](https://github.com/carlo-chica/sop-library) | Standardize repeatable workflows and handoffs |
+| [Operations Case Studies](https://github.com/carlo-chica/operations-case-studies) | Explain operational challenges, interventions and outcomes |
 
 Demonstration projects use fictional or sanitized data. Client-specific information is kept private.
 
